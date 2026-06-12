@@ -1,0 +1,40 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF4E6"/>
+      <stop offset="1" stop-color="#F7C873"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#EDEDED"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" rx="42" fill="url(#bg)"/>
+  <circle cx="1040" cy="112" r="58" fill="#FFD166" fill-opacity="0.7"/>
+  <circle cx="142" cy="130" r="36" fill="#FFF1C9"/>
+  <path d="M110 200C230 150 360 150 490 200C620 250 760 250 890 200C990 160 1070 160 1140 180V700H60V220C80 215 95 208 110 200Z" fill="#8D5524" fill-opacity="0.1"/>
+  <rect x="190" y="170" width="820" height="470" rx="34" fill="#FFFFFF" fill-opacity="0.5"/>
+  <rect x="240" y="240" width="720" height="300" rx="28" fill="#FFFDF8"/>
+  <ellipse cx="600" cy="420" rx="210" ry="110" fill="#F2F2F2"/>
+  <ellipse cx="600" cy="408" rx="178" ry="88" fill="url(#plate)"/>
+  <path d="M510 300C570 266 630 266 690 300C730 322 750 354 750 390C750 456 685 500 600 500C515 500 450 456 450 390C450 354 470 322 510 300Z" fill="#D1495B"/>
+  <path d="M548 292C564 268 586 252 600 252C614 252 636 268 652 292C666 314 654 340 630 346C614 350 586 350 570 346C546 340 534 314 548 292Z" fill="#E76F51"/>
+  <rect x="362" y="330" width="98" height="40" rx="20" fill="#2A9D8F"/>
+  <rect x="740" y="330" width="98" height="40" rx="20" fill="#2A9D8F"/>
+  <rect x="410" y="456" width="380" height="22" rx="11" fill="#E9C46A"/>
+  <rect x="450" y="490" width="300" height="14" rx="7" fill="#8AB17D"/>
+  <circle cx="320" cy="510" r="64" fill="#F4A261"/>
+  <circle cx="880" cy="508" r="64" fill="#F4A261"/>
+  <path d="M300 492L290 430" stroke="#7F5539" stroke-width="10" stroke-linecap="round"/>
+  <path d="M900 492L910 430" stroke="#7F5539" stroke-width="10" stroke-linecap="round"/>
+  <path d="M290 430C286 400 306 378 336 378C360 378 378 392 388 414" stroke="#7F5539" stroke-width="10" stroke-linecap="round"/>
+  <path d="M910 430C914 400 894 378 864 378C840 378 822 392 812 414" stroke="#7F5539" stroke-width="10" stroke-linecap="round"/>
+  <rect x="430" y="120" width="340" height="68" rx="34" fill="#2D6A4F"/>
+  <path d="M470 154H730" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <path d="M503 92L508 46" stroke="#C1121F" stroke-width="12" stroke-linecap="round"/>
+  <path d="M548 92L556 44" stroke="#C1121F" stroke-width="12" stroke-linecap="round"/>
+  <path d="M596 92L600 40" stroke="#C1121F" stroke-width="12" stroke-linecap="round"/>
+  <path d="M644 92L640 44" stroke="#C1121F" stroke-width="12" stroke-linecap="round"/>
+  <path d="M690 92L682 46" stroke="#C1121F" stroke-width="12" stroke-linecap="round"/>
+  <text x="600" y="646" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#7F5539">Sajian hangat untuk momen istimewa</text>
+</svg>
